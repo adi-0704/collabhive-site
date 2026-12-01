@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-29T21:48:08.501779+00:00",
+  "generated_at": "2026-12-01T04:45:41.952060+00:00",
   "status": "fail",
   "checks": [
     {
       "name": "pipeline_ran",
       "status": "ok",
-      "detail": "Last run 10h ago.",
+      "detail": "Last run 15h ago.",
       "fix": ""
     },
     {
       "name": "mail_flowing",
       "status": "fail",
-      "detail": "No email sent for 587h, but 1 brand(s) are ready to contact.",
+      "detail": "No email sent for 617h, but 1 brand(s) are ready to contact.",
       "fix": "Usually a missing/expired Gmail app password (OUTREACH_EMAIL_PASS)."
     },
     {
