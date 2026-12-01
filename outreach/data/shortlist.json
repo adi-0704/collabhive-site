@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:03:05.150655+00:00",
+  "generated_at": "2026-12-01T21:36:37.018168+00:00",
   "shortlist": [
     {
       "brand": "UrbanBrew",
@@ -220,6 +220,15 @@
           "score": 0.55
         },
         {
+          "name": "Bhavdeep Kaur",
+          "handle": "@Bhavdeep_kaur",
+          "niche": "Fashion",
+          "city": "Delhi",
+          "followers": 416000,
+          "rate": null,
+          "score": 0.55
+        },
+        {
           "name": "Chetna Kathayat",
           "handle": "@21.chetna",
           "niche": "Fashion",
@@ -245,15 +254,6 @@
           "followers": 8000,
           "rate": null,
           "score": 0.43
-        },
-        {
-          "name": "rukshar mallick",
-          "handle": "@ruksharmallickk",
-          "niche": "food fashion",
-          "city": "delhi",
-          "followers": 7400,
-          "rate": null,
-          "score": 0.428
         }
       ]
     },
