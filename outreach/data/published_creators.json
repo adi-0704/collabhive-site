@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T21:36:44.999753+00:00",
-  "count": 81,
+  "generated_at": "2026-12-03T02:44:32.805844+00:00",
+  "count": 83,
   "creators": [
     {
       "name": "Garima narang",
@@ -727,6 +727,24 @@
       "niche": "Fashion",
       "city": "Delhi",
       "followers": 416000,
+      "platforms": "Instagram, YouTube",
+      "source": "applicant"
+    },
+    {
+      "name": "Pooja Khanna ",
+      "handle": "@https://www.instagram.com/baby_ivaan_mum",
+      "niche": "Food fashion",
+      "city": "Gurgaon & Haryana",
+      "followers": 115000,
+      "platforms": "Instagram, Facebook",
+      "source": "applicant"
+    },
+    {
+      "name": "Tanmay tanwar",
+      "handle": "@tanmaytanwar_",
+      "niche": "Fitness",
+      "city": "Uttrakhand",
+      "followers": 14,
       "platforms": "Instagram, YouTube",
       "source": "applicant"
     }

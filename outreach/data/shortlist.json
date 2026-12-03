@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T21:36:37.018168+00:00",
+  "generated_at": "2026-12-03T02:44:21.685458+00:00",
   "shortlist": [
     {
       "brand": "UrbanBrew",
@@ -229,6 +229,15 @@
           "score": 0.55
         },
         {
+          "name": "Pooja Khanna ",
+          "handle": "@https://www.instagram.com/baby_ivaan_mum",
+          "niche": "Food fashion",
+          "city": "Gurgaon & Haryana",
+          "followers": 115000,
+          "rate": null,
+          "score": 0.55
+        },
+        {
           "name": "Chetna Kathayat",
           "handle": "@21.chetna",
           "niche": "Fashion",
@@ -245,15 +254,6 @@
           "followers": 11500,
           "rate": null,
           "score": 0.443
-        },
-        {
-          "name": "Isha Siddiqui",
-          "handle": "@ishasiddiquii",
-          "niche": "Fashion and beauty ",
-          "city": "Karachi",
-          "followers": 8000,
-          "rate": null,
-          "score": 0.43
         }
       ]
     },
