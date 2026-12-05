@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T04:38:01.035151+00:00",
+  "generated_at": "2026-12-05T12:19:35.974225+00:00",
   "shortlist": [
     {
       "brand": "UrbanBrew",
@@ -138,6 +138,15 @@
       "note": "New serum; want 6 beauty creators with high engagement (not just followers).",
       "matches": [
         {
+          "name": "Poulani Roy ",
+          "handle": "@lifestyle_of_soma",
+          "niche": "Beauty ",
+          "city": "Siliguri",
+          "followers": 126000,
+          "rate": null,
+          "score": 0.55
+        },
+        {
           "name": "Ishika negi",
           "handle": "@__._Ishika._",
           "niche": "Fashion,travel , beauty ",
@@ -178,15 +187,6 @@
           "handle": "@y_aa_n_aa10",
           "niche": "POV, Fashion, Beauty",
           "city": "Bhubaneswar",
-          "followers": 3000,
-          "rate": null,
-          "score": 0.411
-        },
-        {
-          "name": "Sunami devi",
-          "handle": "@https://www.instagram.com/t.sunaamii_",
-          "niche": "Food fashion fitness travel beauty",
-          "city": "India",
           "followers": 3000,
           "rate": null,
           "score": 0.411

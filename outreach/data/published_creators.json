@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T04:38:17.960126+00:00",
-  "count": 83,
+  "generated_at": "2026-12-05T12:19:43.550240+00:00",
+  "count": 84,
   "creators": [
     {
       "name": "Garima narang",
@@ -746,6 +746,15 @@
       "city": "Uttrakhand",
       "followers": 14,
       "platforms": "Instagram, YouTube",
+      "source": "applicant"
+    },
+    {
+      "name": "Poulani Roy ",
+      "handle": "@lifestyle_of_soma",
+      "niche": "Beauty ",
+      "city": "Siliguri",
+      "followers": 126000,
+      "platforms": "Instagram",
       "source": "applicant"
     }
   ]

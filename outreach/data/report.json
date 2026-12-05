@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T04:38:16.872283+00:00",
+  "generated_at": "2026-12-05T12:19:42.721766+00:00",
   "profile": {
     "company": "CollabHive",
     "tagline": "Influencer Marketing Agency",
@@ -351,11 +351,11 @@
         "Glowly",
         "Beauty & Cosmetics",
         [
+          "@lifestyle_of_soma",
           "@__._Ishika._",
           "@_.annnjalii",
           "@ishasiddiquii",
-          "@_sanskritisingh06_",
-          "@y_aa_n_aa10"
+          "@_sanskritisingh06_"
         ]
       ],
       [
@@ -549,12 +549,12 @@
   },
   "social_runway": {
     "rendered_through": "2026-12-29",
-    "days_left": 25,
-    "rendered": 52
+    "days_left": 24,
+    "rendered": 50
   },
   "verification": {
     "ok": true,
-    "checked_at": "2026-12-04T04:38:16.869448+00:00",
+    "checked_at": "2026-12-05T12:19:42.719841+00:00",
     "lookback_hours": 96,
     "recorded_sends": 0,
     "confirmed_in_sent": 0,
@@ -629,14 +629,14 @@
       "brand_conversion_pct": 100.0,
       "approve_rate_pct": 100.0,
       "brief_rate_pct": 0.0,
-      "events_last_24h": 0
+      "events_last_24h": 1
     },
     "proof": {
       "creators_joined": 0,
       "campaigns_run": 0,
-      "alltime_creators": 105,
+      "alltime_creators": 106,
       "alltime_briefs": 2,
-      "generated_at": "2026-12-04T04:38:16.879246+00:00"
+      "generated_at": "2026-12-05T12:19:42.727038+00:00"
     },
     "referrals": {
       "total_referrals": 1,
@@ -654,7 +654,7 @@
     }
   },
   "publish": {
-    "published_count": 83,
+    "published_count": 84,
     "creators": [
       {
         "name": "Garima narang",
@@ -1247,18 +1247,23 @@
         "handle": "@tanmaytanwar_",
         "name": "Tanmay tanwar",
         "niche": "Fitness"
+      },
+      {
+        "handle": "@lifestyle_of_soma",
+        "name": "Poulani Roy ",
+        "niche": "Beauty "
       }
     ],
-    "drafts_count": 82
+    "drafts_count": 83
   },
   "buffer": {
     "queued_count": 0,
-    "needs_media_count": 82,
-    "has_drafts": 82,
+    "needs_media_count": 83,
+    "has_drafts": 83,
     "statuses": {
-      "needs_media": 82
+      "needs_media": 83
     }
   },
   "dnc_count": 1,
-  "last_run": "2026-12-04T04:37:56.929908+00:00"
+  "last_run": "2026-12-05T12:19:29.753429+00:00"
 }
