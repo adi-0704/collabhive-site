@@ -775,5 +775,19 @@
     "referrer": "",
     "source": "seed",
     "ts": "2026-12-05T12:19:36.926406+00:00"
+  },
+  {
+    "kind": "creator_registered",
+    "email": "9604619066",
+    "referrer": "",
+    "source": "seed",
+    "ts": "2026-12-07T13:54:26.087713+00:00"
+  },
+  {
+    "kind": "creator_registered",
+    "email": "swathianandshetty@gmail.com",
+    "referrer": "",
+    "source": "seed",
+    "ts": "2026-12-07T13:54:26.087724+00:00"
   }
 ]
