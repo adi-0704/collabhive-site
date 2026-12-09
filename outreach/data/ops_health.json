@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-08T03:35:57.827202+00:00",
+  "generated_at": "2026-12-09T00:48:59.393787+00:00",
   "status": "fail",
   "checks": [
     {
       "name": "pipeline_ran",
       "status": "ok",
-      "detail": "Last run 14h ago.",
+      "detail": "Last run 10h ago.",
       "fix": ""
     },
     {
       "name": "mail_flowing",
       "status": "fail",
-      "detail": "No email sent for 784h, but 1 brand(s) are ready to contact.",
+      "detail": "No email sent for 806h, but 1 brand(s) are ready to contact.",
       "fix": "Usually a missing/expired Gmail app password (OUTREACH_EMAIL_PASS)."
     },
     {
@@ -23,7 +23,7 @@
     {
       "name": "hot_leads",
       "status": "warn",
-      "detail": "10 hot lead(s) with no quote for >48h: hello@sugarcosmetics.com, care@kamaayurveda.in, support@damensch.com, woot@mcaffeine.com, care@thesleepcompany.in",
+      "detail": "11 hot lead(s) with no quote for >48h: hello@sugarcosmetics.com, care@kamaayurveda.in, support@damensch.com, woot@mcaffeine.com, care@thesleepcompany.in",
       "fix": "Reply personally — these are the closest thing to revenue you have."
     },
     {
