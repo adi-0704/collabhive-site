@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T18:38:09.054298+00:00",
-  "count": 86,
+  "generated_at": "2026-12-11T19:54:28.862970+00:00",
+  "count": 89,
   "creators": [
     {
       "name": "Garima narang",
@@ -773,6 +773,33 @@
       "city": "Mangalore",
       "followers": 47000,
       "platforms": "Instagram, YouTube",
+      "source": "applicant"
+    },
+    {
+      "name": "Neha Pandey ",
+      "handle": "@Mommylife_vlog",
+      "niche": "Mom creator ",
+      "city": "Delhi",
+      "followers": 102000,
+      "platforms": "Instagram, YouTube, Facebook",
+      "source": "applicant"
+    },
+    {
+      "name": "Karishma Sehgal ",
+      "handle": "@Https://instagram.com/karishma_sehgal31",
+      "niche": "Home , lifestyle, mom",
+      "city": "Kashipur",
+      "followers": 39600,
+      "platforms": "Instagram, YouTube",
+      "source": "applicant"
+    },
+    {
+      "name": "Neha Agrawal",
+      "handle": "@https://www.instagram.com/neha_momlife",
+      "niche": "Postpartum and baby care",
+      "city": "Noida",
+      "followers": 4000,
+      "platforms": "Instagram, YouTube, Facebook",
       "source": "applicant"
     }
   ]
