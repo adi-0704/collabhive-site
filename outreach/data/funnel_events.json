@@ -810,5 +810,19 @@
     "referrer": "",
     "source": "seed",
     "ts": "2026-12-11T19:54:21.770212+00:00"
+  },
+  {
+    "kind": "creator_registered",
+    "email": "samour.ayushi@gmail.com",
+    "referrer": "",
+    "source": "seed",
+    "ts": "2026-12-12T18:37:05.326531+00:00"
+  },
+  {
+    "kind": "creator_registered",
+    "email": "mail@supermommitali.com",
+    "referrer": "",
+    "source": "seed",
+    "ts": "2026-12-12T18:37:05.326545+00:00"
   }
 ]
