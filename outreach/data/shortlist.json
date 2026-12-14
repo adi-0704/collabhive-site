@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:04:31.541936+00:00",
+  "generated_at": "2026-12-14T19:43:38.468771+00:00",
   "shortlist": [
     {
       "brand": "UrbanBrew",
@@ -147,6 +147,15 @@
           "score": 0.55
         },
         {
+          "name": "Pammy Rajan",
+          "handle": "@bloggermomslife",
+          "niche": "Lifestyle, parenting beauty fashion ",
+          "city": "Kolkata",
+          "followers": 78000,
+          "rate": null,
+          "score": 0.55
+        },
+        {
           "name": "Ishika negi",
           "handle": "@__._Ishika._",
           "niche": "Fashion,travel , beauty ",
@@ -181,15 +190,6 @@
           "followers": 4600,
           "rate": null,
           "score": 0.417
-        },
-        {
-          "name": "Yana Gupta",
-          "handle": "@y_aa_n_aa10",
-          "niche": "POV, Fashion, Beauty",
-          "city": "Bhubaneswar",
-          "followers": 3000,
-          "rate": null,
-          "score": 0.411
         }
       ]
     },
@@ -238,6 +238,15 @@
           "score": 0.55
         },
         {
+          "name": "Pammy Rajan",
+          "handle": "@bloggermomslife",
+          "niche": "Lifestyle, parenting beauty fashion ",
+          "city": "Kolkata",
+          "followers": 78000,
+          "rate": null,
+          "score": 0.55
+        },
+        {
           "name": "Chetna Kathayat",
           "handle": "@21.chetna",
           "niche": "Fashion",
@@ -245,15 +254,6 @@
           "followers": 11600,
           "rate": null,
           "score": 0.444
-        },
-        {
-          "name": "Anjali Kasamgotre",
-          "handle": "@_.annnjalii",
-          "niche": "beauty , lipsync, song promotion, makeup, skincare ,travel , fashion ",
-          "city": "maharashtra india",
-          "followers": 11500,
-          "rate": null,
-          "score": 0.443
         }
       ]
     },
