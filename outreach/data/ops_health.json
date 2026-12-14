@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T05:38:37.483461+00:00",
+  "generated_at": "2026-12-14T05:08:05.251470+00:00",
   "status": "fail",
   "checks": [
     {
@@ -11,7 +11,7 @@
     {
       "name": "mail_flowing",
       "status": "fail",
-      "detail": "No email sent for 906h, but 1 brand(s) are ready to contact.",
+      "detail": "No email sent for 930h, but 1 brand(s) are ready to contact.",
       "fix": "Usually a missing/expired Gmail app password (OUTREACH_EMAIL_PASS)."
     },
     {
