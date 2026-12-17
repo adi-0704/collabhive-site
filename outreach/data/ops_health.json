@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-16T22:14:17.742113+00:00",
+  "generated_at": "2026-12-17T19:05:27.709350+00:00",
   "status": "fail",
   "checks": [
     {
       "name": "pipeline_ran",
       "status": "ok",
-      "detail": "Last run 8h ago.",
+      "detail": "Last run 9h ago.",
       "fix": ""
     },
     {
       "name": "mail_flowing",
       "status": "fail",
-      "detail": "No email sent for 995h, but 1 brand(s) are ready to contact.",
+      "detail": "No email sent for 1016h, but 1 brand(s) are ready to contact.",
       "fix": "Usually a missing/expired Gmail app password (OUTREACH_EMAIL_PASS)."
     },
     {
@@ -43,15 +43,15 @@
     "sent_24h": 0,
     "sent_7d": 0,
     "sent_total": 244,
-    "replies_total": 11,
+    "replies_total": 12,
     "interested": 3,
-    "negotiating": 8,
+    "negotiating": 9,
     "declined": 0,
     "quotes_sent": 5,
     "pipeline_value": 149600,
     "creators": 0,
     "social_drafts": 91,
     "seo_pages": 19,
-    "reply_rate_pct": 4.5
+    "reply_rate_pct": 4.9
   }
 }
