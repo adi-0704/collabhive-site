@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:10:34.500657+00:00",
+  "generated_at": "2026-12-18T09:55:05.455123+00:00",
   "profile": {
     "company": "CollabHive",
     "tagline": "Influencer Marketing Agency",
@@ -346,7 +346,7 @@
           "@chotapacketbadadhamaakaa",
           "@wanithaashok",
           "@ved19.official",
-          "@https://www.instagram.com/t.sunaamii_"
+          "@chillypannerwithbutternaan"
         ]
       ],
       [
@@ -551,12 +551,12 @@
   },
   "social_runway": {
     "rendered_through": "2026-12-29",
-    "days_left": 12,
-    "rendered": 26
+    "days_left": 11,
+    "rendered": 24
   },
   "verification": {
     "ok": true,
-    "checked_at": "2026-12-17T10:10:34.498690+00:00",
+    "checked_at": "2026-12-18T09:55:05.453373+00:00",
     "lookback_hours": 96,
     "recorded_sends": 0,
     "confirmed_in_sent": 0,
@@ -631,14 +631,14 @@
       "brand_conversion_pct": 100.0,
       "approve_rate_pct": 100.0,
       "brief_rate_pct": 0.0,
-      "events_last_24h": 0
+      "events_last_24h": 1
     },
     "proof": {
       "creators_joined": 0,
       "campaigns_run": 0,
-      "alltime_creators": 114,
+      "alltime_creators": 115,
       "alltime_briefs": 2,
-      "generated_at": "2026-12-17T10:10:34.507929+00:00"
+      "generated_at": "2026-12-18T09:55:05.460526+00:00"
     },
     "referrals": {
       "total_referrals": 1,
@@ -656,7 +656,7 @@
     }
   },
   "publish": {
-    "published_count": 92,
+    "published_count": 94,
     "creators": [
       {
         "name": "Garima narang",
@@ -1294,18 +1294,28 @@
         "handle": "@bloggermomslife",
         "name": "Pammy Rajan",
         "niche": "Lifestyle, parenting beauty fashion "
+      },
+      {
+        "handle": "@anjurisinha",
+        "name": "Anjuri Sinha",
+        "niche": "Fashion, beauty, fitness, experiences"
+      },
+      {
+        "handle": "@chillypannerwithbutternaan",
+        "name": "Sunami devi",
+        "niche": "Food fashion fitness beauty tech"
       }
     ],
-    "drafts_count": 91
+    "drafts_count": 93
   },
   "buffer": {
     "queued_count": 0,
-    "needs_media_count": 91,
-    "has_drafts": 91,
+    "needs_media_count": 93,
+    "has_drafts": 93,
     "statuses": {
-      "needs_media": 91
+      "needs_media": 93
     }
   },
   "dnc_count": 1,
-  "last_run": "2026-12-17T10:10:22.792374+00:00"
+  "last_run": "2026-12-18T09:54:54.742148+00:00"
 }

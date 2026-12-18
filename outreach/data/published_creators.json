@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T10:10:35.504129+00:00",
-  "count": 92,
+  "generated_at": "2026-12-18T09:55:06.612083+00:00",
+  "count": 94,
   "creators": [
     {
       "name": "Garima narang",
@@ -827,6 +827,24 @@
       "city": "Kolkata",
       "followers": 78000,
       "platforms": "Instagram, YouTube, Facebook",
+      "source": "applicant"
+    },
+    {
+      "name": "Anjuri Sinha",
+      "handle": "@anjurisinha",
+      "niche": "Fashion, beauty, fitness, experiences",
+      "city": "Mumbai India",
+      "followers": 2000000,
+      "platforms": "Instagram, Snapchat, Facebook",
+      "source": "applicant"
+    },
+    {
+      "name": "Sunami devi",
+      "handle": "@chillypannerwithbutternaan",
+      "niche": "Food fashion fitness beauty tech",
+      "city": "Jammu",
+      "followers": 5000,
+      "platforms": "Instagram, Snapchat, Other",
       "source": "applicant"
     }
   ]
