@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T10:34:50.235030+00:00",
-  "count": 97,
+  "generated_at": "2026-12-28T11:56:45.432875+00:00",
+  "count": 99,
   "creators": [
     {
       "name": "Garima narang",
@@ -872,6 +872,24 @@
       "city": "Assam/Guwahati",
       "followers": 94215000,
       "platforms": "Instagram, YouTube, Facebook",
+      "source": "applicant"
+    },
+    {
+      "name": "Ayesha Preet",
+      "handle": "@diy_by_ayesha",
+      "niche": "DIY, furniture refurbishing, home decor",
+      "city": "Gurugram",
+      "followers": 264000,
+      "platforms": "Instagram, YouTube, Facebook",
+      "source": "applicant"
+    },
+    {
+      "name": "Dhruv Sharma",
+      "handle": "@https://www.instagram.com/dhruvsharma._",
+      "niche": "Lifestyle, Fashion, Fitness",
+      "city": "Delhi",
+      "followers": 3500,
+      "platforms": "Instagram",
       "source": "applicant"
     }
   ]
