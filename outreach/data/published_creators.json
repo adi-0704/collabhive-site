@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T11:56:45.432875+00:00",
-  "count": 99,
+  "generated_at": "2026-12-29T11:22:49.559403+00:00",
+  "count": 100,
   "creators": [
     {
       "name": "Garima narang",
@@ -889,6 +889,15 @@
       "niche": "Lifestyle, Fashion, Fitness",
       "city": "Delhi",
       "followers": 3500,
+      "platforms": "Instagram",
+      "source": "applicant"
+    },
+    {
+      "name": "Raghav",
+      "handle": "@raghavv.raw",
+      "niche": "Travel",
+      "city": "Pune-Mumbai",
+      "followers": 55000,
       "platforms": "Instagram",
       "source": "applicant"
     }

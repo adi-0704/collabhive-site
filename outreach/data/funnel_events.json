@@ -866,5 +866,12 @@
     "referrer": "",
     "source": "seed",
     "ts": "2026-12-28T11:56:37.723589+00:00"
+  },
+  {
+    "kind": "creator_registered",
+    "email": "raghav.mov@gmail.com",
+    "referrer": "",
+    "source": "seed",
+    "ts": "2026-12-29T11:22:43.396714+00:00"
   }
 ]
