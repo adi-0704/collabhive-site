@@ -99,10 +99,13 @@
     "niche": "Food & Beverage",
     "city": "Chennai",
     "website": "https://www.sweetkaramcoffee.com",
-    "email": "",
-    "emails": [],
+    "email": "hello@99brands.com?subject=interested%20in%20sweetkaramcoffee.com",
+    "emails": [
+      "hello@99brands.com?subject=interested%20in%20sweetkaramcoffee.com",
+      "hello@99brands.com"
+    ],
     "source": "seed",
-    "has_email": false
+    "has_email": true
   },
   {
     "name": "The Good Bug",
@@ -840,12 +843,10 @@
     "niche": "Fitness & Wellness",
     "city": "Pune",
     "website": "https://myfitness.in",
-    "email": "care@myfitness.co.in",
-    "emails": [
-      "care@myfitness.co.in"
-    ],
+    "email": "",
+    "emails": [],
     "source": "seed",
-    "has_email": true
+    "has_email": false
   },
   {
     "name": "Muse Wellness",

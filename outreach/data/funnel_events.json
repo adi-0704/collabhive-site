@@ -873,5 +873,12 @@
     "referrer": "",
     "source": "seed",
     "ts": "2026-12-29T11:22:43.396714+00:00"
+  },
+  {
+    "kind": "creator_registered",
+    "email": "kushali.mittal@gmail.com",
+    "referrer": "",
+    "source": "seed",
+    "ts": "2027-01-01T11:30:45.582630+00:00"
   }
 ]

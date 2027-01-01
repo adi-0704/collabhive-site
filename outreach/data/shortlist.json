@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:21:17.043614+00:00",
+  "generated_at": "2027-01-01T11:30:45.029033+00:00",
   "shortlist": [
     {
       "brand": "UrbanBrew",
@@ -28,6 +28,15 @@
           "score": 0.8
         },
         {
+          "name": "Kushali gupta",
+          "handle": "@Kushaliguptaa",
+          "niche": "Lifestyle, parenting & fashion",
+          "city": "Delhi",
+          "followers": 145000,
+          "rate": null,
+          "score": 0.8
+        },
+        {
           "name": "rukshar mallick",
           "handle": "@ruksharmallickk",
           "niche": "food fashion",
@@ -51,15 +60,6 @@
           "niche": "Food",
           "city": "Malout, Punjab",
           "followers": 124000,
-          "rate": null,
-          "score": 0.55
-        },
-        {
-          "name": "SPICEFORTASTE ",
-          "handle": "@https://www.instagram.com/spicefortaste",
-          "niche": "Recipes, Food Content, Kitchen based Equipment ",
-          "city": "Chennai",
-          "followers": 200000,
           "rate": null,
           "score": 0.55
         }
@@ -101,6 +101,15 @@
           "score": 0.55
         },
         {
+          "name": "Kushali gupta",
+          "handle": "@Kushaliguptaa",
+          "niche": "Lifestyle, parenting & fashion",
+          "city": "Delhi",
+          "followers": 145000,
+          "rate": null,
+          "score": 0.55
+        },
+        {
           "name": "Wanitha Ashok ",
           "handle": "@wanithaashok",
           "niche": "Fitness",
@@ -117,15 +126,6 @@
           "followers": 21600,
           "rate": null,
           "score": 0.481
-        },
-        {
-          "name": "Sunami devi",
-          "handle": "@chillypannerwithbutternaan",
-          "niche": "Food fashion fitness beauty tech",
-          "city": "Jammu",
-          "followers": 5000,
-          "rate": null,
-          "score": 0.419
         }
       ]
     },
@@ -165,6 +165,15 @@
           "score": 0.55
         },
         {
+          "name": "Kushali gupta",
+          "handle": "@Kushaliguptaa",
+          "niche": "Lifestyle, parenting & fashion",
+          "city": "Delhi",
+          "followers": 145000,
+          "rate": null,
+          "score": 0.55
+        },
+        {
           "name": "Ishika negi",
           "handle": "@__._Ishika._",
           "niche": "Fashion,travel , beauty ",
@@ -181,15 +190,6 @@
           "followers": 11500,
           "rate": null,
           "score": 0.443
-        },
-        {
-          "name": "Isha Siddiqui",
-          "handle": "@ishasiddiquii",
-          "niche": "Fashion and beauty ",
-          "city": "Karachi",
-          "followers": 8000,
-          "rate": null,
-          "score": 0.43
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T11:21:23.871246+00:00",
-  "count": 100,
+  "generated_at": "2027-01-01T11:30:49.923573+00:00",
+  "count": 101,
   "creators": [
     {
       "name": "Garima narang",
@@ -899,6 +899,15 @@
       "city": "Pune-Mumbai",
       "followers": 55000,
       "platforms": "Instagram",
+      "source": "applicant"
+    },
+    {
+      "name": "Kushali gupta",
+      "handle": "@Kushaliguptaa",
+      "niche": "Lifestyle, parenting & fashion",
+      "city": "Delhi",
+      "followers": 145000,
+      "platforms": "Instagram, Facebook",
       "source": "applicant"
     }
   ]
