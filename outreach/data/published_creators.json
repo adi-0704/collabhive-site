@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T11:30:49.923573+00:00",
-  "count": 101,
+  "generated_at": "2027-01-02T10:41:34.398457+00:00",
+  "count": 102,
   "creators": [
     {
       "name": "Garima narang",
@@ -908,6 +908,15 @@
       "city": "Delhi",
       "followers": 145000,
       "platforms": "Instagram, Facebook",
+      "source": "applicant"
+    },
+    {
+      "name": "Harshita Kasera",
+      "handle": "@harshitakasera",
+      "niche": "Lifestyle ",
+      "city": "Delhi",
+      "followers": 310000,
+      "platforms": "Instagram",
       "source": "applicant"
     }
   ]

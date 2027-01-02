@@ -99,9 +99,8 @@
     "niche": "Food & Beverage",
     "city": "Chennai",
     "website": "https://www.sweetkaramcoffee.com",
-    "email": "hello@99brands.com?subject=interested%20in%20sweetkaramcoffee.com",
+    "email": "hello@99brands.com",
     "emails": [
-      "hello@99brands.com?subject=interested%20in%20sweetkaramcoffee.com",
       "hello@99brands.com"
     ],
     "source": "seed",
